@@ -33,7 +33,7 @@ class claps_main {
 			//manage the stored variable and option values when registering or deactivating
 			register_activation_hook($loc, array($this, 'claps_load_options' ));
 			register_deactivation_hook($loc, array($this, 'claps_unset_options' ));
-			register_uninstall_hook ($loc, array($this, 'claps_uninstall'));
+//			register_uninstall_hook ($loc, array($this, 'claps_uninstall'));
 		} else {
 			add_action('wp_enqueue_scripts', array($this, 'claps_enqueue_main'));
 		}
@@ -306,11 +306,7 @@ class claps_main {
 	}
 
 	function claps_unset_options() {
-        delete_option('claps_options');
-	}
-
-	function claps_uninstall() {
-		delete_option('claps_options');
+        //delete_option('claps_options');
 	}
 
 }

@@ -40,7 +40,7 @@ function claps_main( $atts, $content=null ){
 			$clean_content = trim($content);
 			$clean_content = shortcode_unautop($clean_content);
 			$clean_content = preg_replace('#^(?:<p>|<br\s*/?>)+|(?:</p>|<br\s*/?>)+$#i', '', $clean_content);
-			$parsed_content = wp_kses_post(do_shortcode($clean_content));
+			$parsed_content = do_shortcode(wp_kses_post($clean_content));
 			$out .= '<div class="claps-toggle-text" style="--collapse-hf:' . esc_attr($hf) . ';--collapse-ht:' . esc_attr($ht) . ';" ' .
 			//$out .= '<div class="claps-toggle-text" ' .
 			        'data-title="' . esc_attr($atts['title']) . '" data-swaptitle="' . esc_attr($atts['swaptitle']) . '" ' .
@@ -53,7 +53,7 @@ function claps_main( $atts, $content=null ){
 			$out .= '</div>';
 		}
 	} else {
-		$out .= '<div>'.wp_kses_post(do_shortcode($content)).'</div>';
+		$out .= '<div>' . do_shortcode(wp_kses_post($content ?? '')) . '</div>';
 	}
 	return $out;
 }

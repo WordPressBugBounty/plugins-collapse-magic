@@ -4,11 +4,11 @@
  * Text Domain: collapse-magic
  * Plugin URI:  https://hub5050.com/products/collapse-magic/
  * Description: An easy and secure way to display (collapsible) read-more text on a page.
- * Version:     1.5.0
+ * Version:     1.6.1
  * Author:		Clinton [Hub5050.com]
  * Author URI:  http://www.creatorseo.com
- * License:     GPLv3
- * Last change: 2026-02-19
+ * License:     GPLv2 or later
+ * Last change: 2026-11-03
  *
  * Copyright 2024-26 CreatorSEO (email : info@creatorseo.com)
  *
@@ -32,8 +32,8 @@ if (!defined('WPINC')){
 }
 
 //error_reporting(E_ALL);
-$claps_debug = false;
-define( 'CLAPS_VERSION', $claps_debug? (string) time(): '1.5.0');
+$claps_debug = true;
+define( 'CLAPS_VERSION', $claps_debug? (string) time(): '1.6.1');
 define( 'CLAPS_ROOT', __FILE__ );
 define( 'CLAPS_DIR', plugin_dir_path( __FILE__ ) );
 require_once( CLAPS_DIR . 'class.collapse-magic.php');

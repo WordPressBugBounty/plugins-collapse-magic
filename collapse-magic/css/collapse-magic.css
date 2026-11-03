@@ -5,6 +5,29 @@
     --collapse-ht: 100px;
 }
 
+/* Accessible toggle with a text-link appearance. */
+.claps-toggle-text button.claps-text-collapse-button {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    letter-spacing: inherit;
+    margin: 0;
+    padding: 0;
+    text-align: inherit;
+    text-transform: none;
+}
+
+.claps-toggle-text button.claps-text-collapse-button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+
 /* define the inner text areas block position */
 .claps-text-inner {
     position: relative;
@@ -59,3 +82,4 @@
 .claps-toggle-text .claps-text-toggle-expanded:after {
     display: none;
 }
+
