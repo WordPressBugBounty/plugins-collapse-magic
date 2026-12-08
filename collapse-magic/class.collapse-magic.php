@@ -258,7 +258,7 @@ class claps_main {
 	 */
 	public function claps_dashboard_widget(){
 		$is_december = ( (int) wp_date('n') === 12 );
-		$img  = $is_december ? 'img/xmas_wishes.png' : 'img/magic-notice.png';
+		$img  = $is_december ? 'img/xmas-wishes.png' : 'img/magic-notice.png';
 		$logo = plugins_url( $img, __FILE__ );
 //		$url = add_query_arg(
 //			[ 'page' => 'claps_menu_page' ],

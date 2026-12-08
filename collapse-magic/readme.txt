@@ -3,8 +3,8 @@ Contributors: creatorseo, clinton101
 Donate link: https://leads5050.com/
 Tags: accordion, collapse text, fade text, read-more text, fade content
 Requires at least: 6.1
-Tested up to: 7.1
-Stable tag: 1.6.1
+Tested up to: 7.2
+Stable tag: 1.6.2
 Requires PHP: 7.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -94,6 +94,9 @@ This plugin was inspired by the approach used by:
 - [Nelson Miller: How To Expand And Collapse Text In Divi](https://www.peeayecreative.com/how-to-expand-and-collapse-text-in-divi/): the jQuery code was modified for this plugin.
 
 == Changelog ==
+
+= 1.6.2 =
+* Image reference fixed.
 
 = 1.6.1 =
 * Improved security when displaying toggle labels and icons.

@@ -4,17 +4,18 @@
  * Text Domain: collapse-magic
  * Plugin URI:  https://hub5050.com/products/collapse-magic/
  * Description: An easy and secure way to display (collapsible) read-more text on a page.
- * Version:     1.6.1
+ * Version:     1.6.2
  * Author:		Clinton [Hub5050.com]
  * Author URI:  http://www.creatorseo.com
  * License:     GPLv2 or later
- * Last change: 2026-11-03
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * Last change: 2026-12-08
  *
  * Copyright 2024-26 CreatorSEO (email : info@creatorseo.com)
  *
  * This program is free software; you can redistribute it and/or modify
- * it under the terms of the GNU General Public License, version 3, as
- * published by the Free Software Foundation.
+ * it under the terms of the GNU General Public License, version 2 or later,
+ * as published by the Free Software Foundation.
  *
  * This program is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
